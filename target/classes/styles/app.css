@@ -1,0 +1,446 @@
+.root {
+    -fx-font-family: "Manrope", "Segoe UI", sans-serif;
+    -fx-font-size: 13.5px;
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1246A2;
+}
+
+.h1 {
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1246A2;
+}
+
+.h2 {
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1246A2;
+}
+
+.h2-white {
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #FFFFFF;
+}
+
+.subtitle {
+    -fx-font-size: 13.5px;
+    -fx-text-fill: rgba(18, 70, 162, 0.72);
+}
+
+.sidebar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: transparent rgba(18, 70, 162, 0.13) transparent transparent;
+    -fx-border-width: 0 1 0 0;
+    -fx-padding: 24 16 20 16;
+}
+
+.side-section-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(18, 70, 162, 0.5);
+    -fx-padding: 0 10 4 10;
+}
+
+.side-link {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1246A2;
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-background-radius: 10;
+    -fx-padding: 10 12 10 12;
+    -fx-cursor: hand;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.side-link:hover {
+    -fx-background-color: #F6F8FB;
+}
+
+.side-link-active {
+    -fx-background-color: #1246A2;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 700;
+    -fx-background-radius: 10;
+    -fx-padding: 10 12 10 12;
+    -fx-cursor: hand;
+}
+
+.side-badge {
+    -fx-background-color: #BDE64E;
+    -fx-text-fill: #1246A2;
+    -fx-font-size: 11px;
+    -fx-font-weight: 800;
+    -fx-background-radius: 999;
+    -fx-padding: 2 8 2 8;
+}
+
+.user-card {
+    -fx-background-color: #F6F8FB;
+    -fx-background-radius: 10;
+    -fx-padding: 10 10 10 10;
+    -fx-cursor: hand;
+}
+
+.user-card:hover {
+    -fx-background-color: #EEF3FC;
+}
+
+.avatar-circle {
+    -fx-background-color: #1246A2;
+    -fx-text-fill: #BDE64E;
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-size: 12px;
+    -fx-font-weight: 800;
+    -fx-background-radius: 999;
+    -fx-min-width: 34;
+    -fx-min-height: 34;
+    -fx-max-width: 34;
+    -fx-max-height: 34;
+    -fx-alignment: CENTER;
+}
+
+.hero-bar {
+    -fx-border-color: transparent transparent rgba(18, 70, 162, 0.13) transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 0 0 16 0;
+}
+
+.workspace-scroll {
+    -fx-background-color: #FFFFFF;
+    -fx-background: #FFFFFF;
+    -fx-border-color: transparent;
+}
+
+.workspace-scroll > .viewport {
+    -fx-background-color: #FFFFFF;
+}
+
+.surface {
+    -fx-background-color: #F6F8FB;
+    -fx-background-radius: 14;
+    -fx-padding: 20;
+}
+
+.surface-white {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10;
+    -fx-padding: 14 16 14 16;
+}
+
+.blue-card {
+    -fx-background-color: #1246A2;
+    -fx-background-radius: 14;
+    -fx-padding: 20;
+}
+
+.btn-primary {
+    -fx-background-color: #1246A2;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-background-radius: 999;
+    -fx-padding: 9 18 9 18;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #0B2E6E;
+}
+
+.btn-lime {
+    -fx-background-color: #BDE64E;
+    -fx-text-fill: #1246A2;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-background-radius: 999;
+    -fx-padding: 9 18 9 18;
+    -fx-cursor: hand;
+}
+
+.btn-lime:hover {
+    -fx-background-color: #AFDA39;
+}
+
+.btn-outline {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1246A2;
+    -fx-border-color: rgba(18, 70, 162, 0.16);
+    -fx-border-radius: 999;
+    -fx-background-radius: 999;
+    -fx-font-weight: 700;
+    -fx-font-size: 12.5px;
+    -fx-padding: 7 15 7 15;
+    -fx-cursor: hand;
+}
+
+.btn-outline:hover {
+    -fx-background-color: #F6F8FB;
+    -fx-border-color: #1246A2;
+}
+
+.btn-soft {
+    -fx-background-color: #F6F8FB;
+    -fx-text-fill: #1246A2;
+    -fx-font-weight: 700;
+    -fx-font-size: 12.5px;
+    -fx-background-radius: 999;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.btn-soft:hover {
+    -fx-background-color: #BDE64E;
+}
+
+.class-pill {
+    -fx-background-color: #F6F8FB;
+    -fx-text-fill: #1246A2;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-background-radius: 999;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.class-pill:hover {
+    -fx-background-color: #EEF3FC;
+}
+
+.class-pill-active {
+    -fx-background-color: #1246A2;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-background-radius: 999;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.cal-arrow {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1246A2;
+    -fx-font-weight: 700;
+    -fx-background-radius: 999;
+    -fx-min-width: 34;
+    -fx-min-height: 34;
+    -fx-max-width: 34;
+    -fx-max-height: 34;
+    -fx-cursor: hand;
+}
+
+.cal-arrow:hover {
+    -fx-background-color: #BDE64E;
+}
+
+.cal-weekday {
+    -fx-font-size: 11px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(18, 70, 162, 0.52);
+    -fx-alignment: CENTER;
+}
+
+.cal-day {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 10;
+    -fx-min-height: 44;
+    -fx-pref-height: 46;
+    -fx-cursor: default;
+}
+
+.cal-day-avail {
+    -fx-background-color: #EEF3FC;
+    -fx-background-radius: 10;
+    -fx-min-height: 44;
+    -fx-pref-height: 46;
+    -fx-cursor: hand;
+}
+
+.cal-day-avail:hover {
+    -fx-background-color: #BDE64E;
+}
+
+.cal-day-selected {
+    -fx-background-color: #1246A2;
+    -fx-background-radius: 10;
+    -fx-min-height: 44;
+    -fx-pref-height: 46;
+    -fx-cursor: hand;
+}
+
+.cal-day-num {
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-weight: 700;
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #1246A2;
+}
+
+.cal-day-num-selected {
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-weight: 700;
+    -fx-font-size: 13.5px;
+    -fx-text-fill: #FFFFFF;
+}
+
+.cal-day-num-muted {
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-weight: 700;
+    -fx-font-size: 13.5px;
+    -fx-text-fill: rgba(18, 70, 162, 0.32);
+}
+
+.pill-lime {
+    -fx-background-color: #BDE64E;
+    -fx-text-fill: #1246A2;
+    -fx-font-size: 11px;
+    -fx-font-weight: 800;
+    -fx-background-radius: 999;
+    -fx-padding: 3 10 3 10;
+}
+
+.pill-blue {
+    -fx-background-color: #1246A2;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 11px;
+    -fx-font-weight: 700;
+    -fx-background-radius: 999;
+    -fx-padding: 3 10 3 10;
+}
+
+.pill-white {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1246A2;
+    -fx-font-size: 11px;
+    -fx-font-weight: 700;
+    -fx-background-radius: 999;
+    -fx-padding: 3 10 3 10;
+}
+
+.kpi-val {
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-size: 26px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #1246A2;
+}
+
+.kpi-label {
+    -fx-font-size: 11px;
+    -fx-font-weight: 700;
+    -fx-text-fill: rgba(18, 70, 162, 0.6);
+}
+
+.date-badge {
+    -fx-background-color: #1246A2;
+    -fx-background-radius: 10;
+    -fx-min-width: 54;
+    -fx-min-height: 54;
+    -fx-max-width: 54;
+    -fx-max-height: 54;
+    -fx-alignment: CENTER;
+}
+
+.date-badge-day {
+    -fx-font-family: "Bricolage Grotesque", "Manrope", sans-serif;
+    -fx-font-weight: 800;
+    -fx-font-size: 17px;
+    -fx-text-fill: #BDE64E;
+}
+
+.date-badge-month {
+    -fx-font-size: 10px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #FFFFFF;
+}
+
+.table-header {
+    -fx-background-color: #EEF3FC;
+    -fx-padding: 11 14 11 14;
+}
+
+.table-th {
+    -fx-font-size: 11px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #1246A2;
+}
+
+.table-row {
+    -fx-background-color: #F6F8FB;
+    -fx-border-color: transparent transparent #FFFFFF transparent;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 12 14 12 14;
+}
+
+.input-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: rgba(18, 70, 162, 0.16);
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 9 12 9 12;
+    -fx-text-fill: #1246A2;
+    -fx-font-size: 13.5px;
+}
+
+.input-field:focused {
+    -fx-border-color: #1246A2;
+}
+
+.modal-backdrop {
+    -fx-background-color: rgba(11, 46, 110, 0.38);
+}
+
+.modal-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 14;
+    -fx-border-color: rgba(18, 70, 162, 0.15);
+    -fx-border-radius: 14;
+}
+
+.modal-head {
+    -fx-background-color: #1246A2;
+    -fx-background-radius: 14 14 0 0;
+    -fx-padding: 14 18 14 18;
+}
+
+.modal-foot {
+    -fx-background-color: #F6F8FB;
+    -fx-background-radius: 0 0 14 14;
+    -fx-padding: 12 18 12 18;
+}
+
+.inline-alert {
+    -fx-background-color: transparent;
+    -fx-text-fill: #DC2626;
+    -fx-font-weight: 600;
+    -fx-font-size: 12.5px;
+    -fx-padding: 0;
+}
+
+.account-row {
+    -fx-background-color: transparent;
+    -fx-background-radius: 10;
+    -fx-padding: 10 12 10 12;
+    -fx-cursor: hand;
+}
+
+.account-row:hover {
+    -fx-background-color: #F6F8FB;
+}
+
+.account-row-active {
+    -fx-background-color: #BDE64E;
+    -fx-background-radius: 10;
+    -fx-padding: 10 12 10 12;
+    -fx-cursor: hand;
+}
+
+.toast {
+    -fx-background-color: #1246A2;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: 600;
+    -fx-font-size: 12.5px;
+    -fx-background-radius: 8;
+    -fx-padding: 9 15 9 15;
+}
